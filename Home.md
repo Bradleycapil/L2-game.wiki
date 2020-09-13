@@ -1,7 +1,7 @@
 
 jump is a game where the word jump jumps over the word hole 
 
-How do you win?
+How do you win?</br>
 you win by reaching a score of 2000
 
 How do you lose?
